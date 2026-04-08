@@ -19,9 +19,17 @@ The toolkit is game-agnostic on the source side — you just need a folder of `.
 ```
 scripts/   Python tools for matching, transcribing, converting, and applying
 docs/      Step-by-step guides
-prompts/   AI prompts for the parts that need an LLM (extraction, matching review)
+prompts/   AI prompts for the parts that need an LLM (extraction, matching review, full workflow)
+skills/    Claude Code skills (installable as slash commands)
 examples/  Example matches.csv files from real mods
 ```
+
+## Easiest path: let an AI walk you through it
+
+If you'd rather not run each step by hand, there's a guided AI workflow that interviews you, researches the right tools for your source game, installs dependencies, and runs each phase with confirmation prompts:
+
+- **Using Claude Code:** install the skill from `skills/mod-hd2-voices/` and run `/mod-hd2-voices`. See [`skills/README.md`](skills/README.md).
+- **Using any other AI assistant:** paste [`prompts/full_workflow.md`](prompts/full_workflow.md) into a Claude/ChatGPT/Cursor session and follow along.
 
 ## Quick start
 
