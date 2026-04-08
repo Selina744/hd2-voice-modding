@@ -1,0 +1,25 @@
+# Audio working folders — never commit game audio
+wavs/
+wems/
+out/
+*.wav
+*.wem
+*.stream
+*.bnk
+*.pck
+*.bank
+*.patch_*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
